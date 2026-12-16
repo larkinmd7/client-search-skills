@@ -1,0 +1,5 @@
+[
+  {"person":"p1","company":"c1","variant":"A","status":"sent","reply":true,"interest":true,"meeting":false},
+  {"person":"p2","company":"c2","variant":"B","status":"sent","reply":false,"interest":false,"meeting":false},
+  {"person":"p3","company":"c3","variant":"B","status":"scheduled","reply":false,"interest":false,"meeting":false}
+]

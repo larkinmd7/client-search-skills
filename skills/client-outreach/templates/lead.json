@@ -1,0 +1,6 @@
+{
+  "source": "https://example.org/demo",
+  "signal": true,
+  "excluded": false,
+  "dimensions": {"pain_strength": 5, "product_fit": 5, "timing": 4, "reachability": 4, "evidence_quality": 4}
+}
